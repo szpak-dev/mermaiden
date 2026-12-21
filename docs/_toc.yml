@@ -28,3 +28,4 @@ chapters:
             sections:
               - file: contracts/diagram-mutations/characters/README
       - file: reference/api
+  - file: brand/index

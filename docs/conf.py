@@ -38,11 +38,12 @@ nitpick_ignore = [
     ("py:class", "wireup.ioc.container.sync_container.ScopedSyncContainer"),
 ]
 
-myst_enable_extensions = ["colon_fence", "deflist"]
+myst_enable_extensions = ["colon_fence", "deflist", "html_image"]
 suppress_warnings = ["toc.not_included"]
 
 exclude_patterns = ["_build"]
 html_theme = "furo"
+html_favicon = "brand/favicon.svg"
 html_theme_options = {
     "source_repository": "https://github.com/szpak-dev/mermaiden/",
     "source_branch": "main",

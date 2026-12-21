@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="382" height="90" viewBox="0 0 764 180"
+     role="img" aria-labelledby="title">
+  <title id="title">Mermaiden</title>
+  <rect width="764" height="180" fill="#0B2239"/>
+  <g transform="translate(40 40)">
+    <path fill="none" stroke="#FFFAF0" stroke-width="12" stroke-linejoin="round" d="M14 82V24Q14 10 24 21L50 51 76 21Q86 10 86 24V82"/>
+    <g fill="#FFFAF0">
+      <circle cx="14" cy="82" r="12"/>
+      <circle cx="86" cy="82" r="12"/>
+    </g>
+    <circle cx="50" cy="51" r="14" fill="#38E2CA"/>
+    <g transform="translate(128 13)" fill="#FFFAF0" fill-rule="evenodd">
+      <path d="M0 72V1H14L36 39 58 1H72V72H58V24L39 56H33L14 24V72Z"/>
+      <path transform="translate(81 0)" d="M14 50C15 58 21 62 30 62Q39 62 45 56L52 64Q44 74 29 74C11 74 0 62 0 45S12 17 28 17C45 17 55 29 54 50ZM14 40H41C40 33 35 28 28 28S16 32 14 40Z"/>
+      <path transform="translate(144 0)" d="M0 72V19H13V28Q18 16 34 18V32Q14 30 14 48V72Z"/>
+      <path transform="translate(186 0)" d="M0 72V19H13V25C21 14 39 14 46 26C52 19 58 17 66 17Q86 17 86 39V72H72V41Q72 29 62 29Q50 29 50 43V72H36V41Q36 29 26 29Q14 29 14 43V72Z"/>
+      <path transform="translate(281 0)" d="M0 45C0 29 11 17 26 17Q37 17 43 25V19H56V72H43V66Q37 74 26 74C11 74 0 62 0 45ZM14 45C14 55 20 62 29 62S43 55 43 45S37 29 29 29S14 36 14 45Z"/>
+      <path transform="translate(349 0)" d="M0 19H14V72H0Z"/>
+      <path transform="translate(373 0)" d="M0 45C0 29 11 17 26 17Q37 17 43 25V-2H57V72H43V66Q37 74 26 74C11 74 0 62 0 45ZM14 45C14 55 20 62 29 62S43 55 43 45S37 29 29 29S14 36 14 45Z"/>
+      <path transform="translate(440 0)" d="M14 50C15 58 21 62 30 62Q39 62 45 56L52 64Q44 74 29 74C11 74 0 62 0 45S12 17 28 17C45 17 55 29 54 50ZM14 40H41C40 33 35 28 28 28S16 32 14 40Z"/>
+      <path transform="translate(503 0)" d="M0 72V19H13V25Q19 17 32 17Q53 17 53 40V72H39V42Q39 29 28 29Q14 29 14 44V72Z"/>
+      <circle cx="356" cy="2" r="8.5" fill="#38E2CA"/>
+    </g>
+  </g>
+</svg>
