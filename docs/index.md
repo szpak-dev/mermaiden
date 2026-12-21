@@ -10,3 +10,5 @@ Start with [Create a sequence diagram](tutorials/create-a-sequence-diagram.md). 
 The [architecture and ownership map](architecture/index.md) records dependency direction and canonical implementation
 authorities. The [glossary](glossary/index.md) fixes Mermaiden's vocabulary, while the
 [reference](reference/index.md) gives exact CLI, generated contract, and Python API details.
+
+The [brand guide](brand/index.md) explains how to describe Mermaiden and provides its logos, colors and reuse terms.
