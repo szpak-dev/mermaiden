@@ -59,8 +59,10 @@ package-check: renderer-install
 	$(PYTHON) -m twine check "$$artifacts"/*; \
 	set -- "$$artifacts"/*.tar.gz; \
 	export MERMAIDEN_SDIST="$$1"; \
+	playwright_version=$$($(PYTHON) -c 'from importlib.metadata import version; print(version("playwright"))'); \
 	cd "$$temporary"; \
-	PATH="$(CURDIR)/node_modules/.bin:$$PATH" $(UV) run --isolated --no-project --with "$$artifacts"/*.whl --with pytest --with playwright \
+	PATH="$(CURDIR)/node_modules/.bin:$$PATH" $(UV) run --isolated --no-project --with "$$artifacts"/*.whl \
+		--with pytest --with "playwright==$$playwright_version" \
 		python -I -m pytest -c "$(CURDIR)/pyproject.toml" -o "cache_dir=$$temporary/pytest-cache" \
 		-m "not freshness and not configuration_render and not caller_snapshots" "$(CURDIR)/tests/installed" \
 		"$(CURDIR)/tests/mermaiden/contracts/test_png_rendering.py" \
